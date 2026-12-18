@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Samwise Desktop
+Comment=Local read-only desktop assistant
+Exec=@HOME@/.local/bin/samwise-desktop
+Icon=help-browser
+Terminal=false
+Categories=Utility;Accessibility;
+StartupNotify=true

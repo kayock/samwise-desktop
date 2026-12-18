@@ -1,0 +1,3 @@
+#!/bin/bash
+export GTK_A11Y="${GTK_A11Y:-atspi}"
+exec python3 "@HOME@/.local/share/samwise-desktop/samwise_desktop.py" "$@"
